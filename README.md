@@ -20,7 +20,7 @@ A simple and responsive Task Manager built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-(will add after deploying)
+https://kanhaiya0802.github.io/todo-list/
 
 ## Author
 
