@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#FFF9F2,#FDEFD9);
+
+}
+
+.container{
+
+    width:450px;
+
+    background:#fff;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:8px;
+
+    color:#222;
+}
+
+p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:25px;
+
+    font-size:15px;
+}
+
+.input-section{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+#todo-input{
+
+    flex:1;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+#todo-input:focus{
+
+    border-color:#4f8cff;
+}
+
+#add-btn{
+
+    padding:12px 18px;
+
+    border:none;
+
+    background:#4f8cff;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#add-btn:hover{
+
+    background:#346dff;
+}
+
+#todo-list{
+
+    list-style:none;
+}
+
+#todo-list li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px;
+
+    margin-bottom:12px;
+
+    background:#f4f6f8;
+
+    border-radius:8px;
+}
+
+#todo-list span{
+
+    flex:1;
+}
+
+#todo-list button{
+
+    border:none;
+
+    padding:8px 14px;
+
+    background:#ff4d4d;
+
+    color:white;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#todo-list button:hover{
+
+    background:#d93636;
+}
